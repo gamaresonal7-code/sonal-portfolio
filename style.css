@@ -303,10 +303,10 @@ button {
     text-align: center;
 
     font-family: 'Oswald', sans-serif;
-    font-size: clamp(180px, 27vw, 380px);
+    font-size: clamp(100px, 19vw, 280px);
     font-weight: 700;
     line-height: 1;
-    letter-spacing: -10px;
+    letter-spacing: -6px;
     white-space: nowrap;
 
     background: linear-gradient(
