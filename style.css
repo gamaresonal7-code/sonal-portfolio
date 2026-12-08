@@ -303,7 +303,7 @@ button {
     text-align: center;
 
     font-family: 'Oswald', sans-serif;
-    font-size: clamp(100px, 19vw, 280px);
+    font-size: clamp(100px, 16vw, 280px);
     font-weight: 700;
     line-height: 1;
     letter-spacing: -6px;
